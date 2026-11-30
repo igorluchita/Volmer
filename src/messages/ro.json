@@ -6,7 +6,10 @@
   "HomePage": {
     "trustRibbon": {
       "title": "Aparate auditive Unitron în Chișinău",
-      "items": ["Consultație gratuită", "Partener oficial Sonova Group"]
+      "items": [
+        "Consultație gratuită",
+        "Partener oficial Sonova Group"
+      ]
     },
     "hero": {
       "eyebrow": "Centrul auditiv Volmer · Chișinău",
@@ -17,14 +20,22 @@
         "Știți ce este cel mai greu când auzul scade? Nu sunetele, ci conversațiile pierdute, oamenii rugați să repete și legătura cu cei din jur care se slăbește.",
         "Veniți la o evaluare gratuită, testați aparatul timp de două săptămâni și verificați-l în viața reală. Apoi decizia vă aparține."
       ],
-      "benefits": ["Evaluare gratuită a auzului și consultație", "Două săptămâni de probă (Flex Trial)", "Garanție 2 ani + suport"],
+      "benefits": [
+        "Evaluare gratuită a auzului și consultație",
+        "Două săptămâni de probă (Flex Trial)",
+        "Garanție 2 ani + suport"
+      ],
       "primaryCta": "Programați-vă la consultația gratuită",
       "secondaryCta": "079 331 839",
       "imageAlt": "Bunic ascultând o poveste spusă de nepoata sa",
       "imageBadge": "Disponibil în Chișinău",
       "floatingEyebrow": "Unitron • Sonova",
       "floatingTitle": "Adaptare auditivă individuală",
-      "trustChecks": ["Testare la Volmer", "Selectare individuală", "Garanție 2 ani + suport"]
+      "trustChecks": [
+        "Testare la Volmer",
+        "Selectare individuală",
+        "Garanție 2 ani + suport"
+      ]
     },
     "problem": {
       "eyebrow": "01 — Recunoașterea problemei",
@@ -52,7 +63,14 @@
         }
       ],
       "panelTitle": "Semne care arată începutul schimbărilor de auz",
-      "signs": ["Vorbiți mai tare decât înainte", "Oamenii vă cer să repetați", "În zgomot vă pierdeți cu totul", "Evitați situațiile sociale", "Ați observat schimbarea cu ceva timp în urmă și ați crezut că va trece", "Nu e doar un inconvenient. E izolare."],
+      "signs": [
+        "Vorbiți mai tare decât înainte",
+        "Oamenii vă cer să repetați",
+        "În zgomot vă pierdeți cu totul",
+        "Evitați situațiile sociale",
+        "Ați observat schimbarea cu ceva timp în urmă și ați crezut că va trece",
+        "Nu e doar un inconvenient. E izolare."
+      ],
       "disclaimer": "Nu amânați: evaluarea gratuită la Volmer durează aproximativ 60 de minute și nu vă obligă la nimic.",
       "cta": "Aflați ce se întâmplă cu auzul dumneavoastră"
     },
@@ -65,10 +83,18 @@
       "introSolution": "Aparatul potrivit funcționează altfel. Nu doar amplifică, ci evidențiază vorbirea din zgomot.",
       "leftTitle": "Amplificator ieftin / căști",
       "leftImageAlt": "Dispozitiv simplu de amplificare a sunetului",
-      "leftPoints": ["Ce amplifică: Toate sunetele deodată — vocea interlocutorului, zgomotul vaselor și huruitul mașinilor", "Reglare: Trebuie să-l reglezi în fiecare minut, căutând rotița când se schimbă mediul", "Senzații: Poate provoca disconfort, dureri de cap, țiuit și suprasolicitarea auzului"],
+      "leftPoints": [
+        "Ce amplifică: Toate sunetele deodată — vocea interlocutorului, zgomotul vaselor și huruitul mașinilor",
+        "Reglare: Trebuie să-l reglezi în fiecare minut, căutând rotița când se schimbă mediul",
+        "Senzații: Poate provoca disconfort, dureri de cap, țiuit și suprasolicitarea auzului"
+      ],
       "rightTitle": "Aparat auditiv Unitron de la Volmer",
       "rightImageAlt": "Aparat auditiv Unitron de tip RIC",
-      "rightPoints": ["Ce amplifică: Evidențiază vocea și filtrează zgomotul, concentrându-se asupra direcției interlocutorului", "Reglare: Se adaptează automat situației și schimbă modurile acustice în fracțiuni de secundă", "Senzații: Este reglat individual, în funcție de audiogramă"],
+      "rightPoints": [
+        "Ce amplifică: Evidențiază vocea și filtrează zgomotul, concentrându-se asupra direcției interlocutorului",
+        "Reglare: Se adaptează automat situației și schimbă modurile acustice în fracțiuni de secundă",
+        "Senzații: Este reglat individual, în funcție de audiogramă"
+      ],
       "calloutTitle": "UN CAZ REAL",
       "calloutText": "«O persoană și-a cumpărat un aparat. După o lună, a încetat să-l mai poarte. De ce? Evaluare superficială. Nu a fost testat în viața reală. Reglare nepotrivită situațiilor sale. Fără sprijin pentru adaptare. Nu aparatul este problema, ci abordarea. Nu se poate cumpăra fără o verificare.»",
       "calloutConclusion": "De aceea propunem Flex Trial: două săptămâni de probă în viața reală, pentru a verifica dacă aparatul funcționează în situațiile dumneavoastră obișnuite.",
@@ -80,7 +106,11 @@
       "title": "Flex Trial: două săptămâni fără risc",
       "intro": "Cum funcționează: vă oferim gratuit un aparat auditiv de probă, cu nivelul tehnologic recomandat. Îl testați timp de două săptămâni în viața obișnuită — acasă, la serviciu și în locurile unde este important să auziți.",
       "checksTitle": "În două săptămâni verificați",
-      "checks": ["Cum funcționează aparatul în viața reală: afară, la ședințe, în restaurant și acasă", "Dacă este confortabil să îl purtați toată ziua", "Dacă vă ajută să auziți mai bine oamenii"],
+      "checks": [
+        "Cum funcționează aparatul în viața reală: afară, la ședințe, în restaurant și acasă",
+        "Dacă este confortabil să îl purtați toată ziua",
+        "Dacă vă ajută să auziți mai bine oamenii"
+      ],
       "weekOneLabel": "Săptămâna 01",
       "weekOneBadge": "Aparatul A",
       "weekOneTitle": "Prima săptămână: poartă aparatul A",
@@ -102,12 +132,27 @@
       "subtitle": "Și cum reducem acest risc",
       "text": "Oamenii se concentrează adesea asupra prețului aparatului. Dar prețul real înseamnă timpul și banii care se pot pierde dacă alegerea nu este potrivită. Aparatul este o investiție în purtarea regulată. Când îl purtați constant, viața se schimbă: participați la conversații, vă simțiți în siguranță la serviciu, iar cei dragi sunt mai aproape. Independența aceasta merită investiția.",
       "outcomes": [
-        {"text": "«Vorbesc liniștit cu oamenii și particip la conversații»", "imageAlt": "Prieteni maturi purtând o conversație relaxată"},
-        {"text": "«Aud clar chiar și în locuri zgomotoase»", "imageAlt": "Persoană într-un spațiu public aglomerat"},
-        {"text": "«Mama s-a schimbat cu totul — zâmbește și nu mai ridică vocea»", "imageAlt": "Familie petrecând timp împreună acasă"}
+        {
+          "text": "«Vorbesc liniștit cu oamenii și particip la conversații»",
+          "imageAlt": "Prieteni maturi purtând o conversație relaxată"
+        },
+        {
+          "text": "«Aud clar chiar și în locuri zgomotoase»",
+          "imageAlt": "Persoană într-un spațiu public aglomerat"
+        },
+        {
+          "text": "«Mama s-a schimbat cu totul — zâmbește și nu mai ridică vocea»",
+          "imageAlt": "Familie petrecând timp împreună acasă"
+        }
       ],
       "systemTitle": "Reducem riscul la minimum prin sistemul nostru",
-      "steps": ["Evaluarea include întrebări despre situațiile importante: la serviciu, afară și acasă cu cei dragi", "Flex Trial: două săptămâni de testare în viața reală înainte de decizia de cumpărare", "Dacă nu există rezultat, veți observa acest lucru în 14 zile și nu cumpărați", "Dacă există rezultat, vă adaptați și aflați cum funcționează aparatul", "După cumpărare, oferim suport: 4 vizite pe an pentru service și reglaje"],
+      "steps": [
+        "Evaluarea include întrebări despre situațiile importante: la serviciu, afară și acasă cu cei dragi",
+        "Flex Trial: două săptămâni de testare în viața reală înainte de decizia de cumpărare",
+        "Dacă nu există rezultat, veți observa acest lucru în 14 zile și nu cumpărați",
+        "Dacă există rezultat, vă adaptați și aflați cum funcționează aparatul",
+        "După cumpărare, oferim suport: 4 vizite pe an pentru service și reglaje"
+      ],
       "cta": "Faceți evaluarea fără obligații"
     },
     "whyVolmer": {
@@ -116,9 +161,21 @@
       "intro": "Trei lucruri fac diferența între un aparat purtat regulat și unul care rămâne pe raft. De aceea oamenii poartă aparatele Volmer constant: funcționează, primesc suport, iar alegerea este făcută după experiența lor personală.",
       "featuredBadge": "DIFERENȚA PRINCIPALĂ",
       "cards": [
-        {"title": "Evaluare și consultație — complet gratuite", "text": "Veniți la clinica noastră, unde vă facem gratuit evaluarea auzului. Sunt două posibilități: dacă auzul este în regulă, plecați liniștit. Dacă depistăm o pierdere de auz, vă arătăm rezultatele și vă prezentăm opțiunile, fără presiune.", "quote": "«Evaluarea este inclusă la prima vizită, fără costuri ascunse»"},
-        {"title": "Două săptămâni de probă (Flex Trial)", "text": "«Testați înainte să cumpărați». Vă oferim un aparat auditiv FLEX:TRIAL pentru două săptămâni. Îl purtați acasă, la serviciu și în vizite. Dacă nu vi se potrivește, îl returnați. Fără obligații și penalități.", "quote": "«Dacă aparatul nu vi se potrivește după probă, îl returnați. Fără penalități.»"},
-        {"title": "După cumpărare — garanție de 2 ani și suport", "text": "Viața se schimbă, iar aparatul necesită reglaje periodice. Patru vizite pe an sunt incluse în garanția de 2 ani: verificarea auzului, reglaje, service și curățare. Vă oferim sprijin pe tot parcursul utilizării aparatului.", "quote": "«Nu este o opțiune. Este o parte esențială a rezultatului pe termen lung.»"}
+        {
+          "title": "Evaluare și consultație — complet gratuite",
+          "text": "Veniți la clinica noastră, unde vă facem gratuit evaluarea auzului. Sunt două posibilități: dacă auzul este în regulă, plecați liniștit. Dacă depistăm o pierdere de auz, vă arătăm rezultatele și vă prezentăm opțiunile, fără presiune.",
+          "quote": "«Evaluarea este inclusă la prima vizită, fără costuri ascunse»"
+        },
+        {
+          "title": "Două săptămâni de probă (Flex Trial)",
+          "text": "«Testați înainte să cumpărați». Vă oferim un aparat auditiv FLEX:TRIAL pentru două săptămâni. Îl purtați acasă, la serviciu și în vizite. Dacă nu vi se potrivește, îl returnați. Fără obligații și penalități.",
+          "quote": "«Dacă aparatul nu vi se potrivește după probă, îl returnați. Fără penalități.»"
+        },
+        {
+          "title": "După cumpărare — garanție de 2 ani și suport",
+          "text": "Viața se schimbă, iar aparatul necesită reglaje periodice. Patru vizite pe an sunt incluse în garanția de 2 ani: verificarea auzului, reglaje, service și curățare. Vă oferim sprijin pe tot parcursul utilizării aparatului.",
+          "quote": "«Nu este o opțiune. Este o parte esențială a rezultatului pe termen lung.»"
+        }
       ],
       "cta": "Programați-vă la prima vizită"
     },
@@ -130,27 +187,88 @@
       "historyTitle": "Istoria Volmer",
       "historyText": "Volmer a început în Germania acum 20 de ani, cu o idee simplă: să ajute oamenii să audă cu onestitate, fără presiune și manipulare. În două decenii am ajutat zeci de mii de oameni să revină la conversații, la serviciu și în viața socială.",
       "historyListTitle": "Experiența ne-a arătat că oamenii poartă aparatele regulat atunci când",
-      "historyItems": ["Persoana înțelege ce se întâmplă cu auzul său", "Poate testa soluția înainte de alegerea finală", "Primește suport și reglaje după achiziție"],
+      "historyItems": [
+        "Persoana înțelege ce se întâmplă cu auzul său",
+        "Poate testa soluția înainte de alegerea finală",
+        "Primește suport și reglaje după achiziție"
+      ],
       "principlesTitle": "Principiile noastre",
       "principles": [
-        {"title": "Evaluare înainte de recomandare", "text": "Dacă aparatul nu este necesar, spunem acest lucru clar."},
-        {"title": "Testare înainte de alegerea finală", "text": "Flex Trial permite verificarea soluției în viața reală."},
-        {"title": "Suport continuu după achiziție", "text": "4 vizite pe an sunt incluse în perioada de garanție de 2 ani."},
-        {"title": "Respect față de persoană", "text": "Indiferent de vârstă sau statut."}
+        {
+          "title": "Evaluare înainte de recomandare",
+          "text": "Dacă aparatul nu este necesar, spunem acest lucru clar."
+        },
+        {
+          "title": "Testare înainte de alegerea finală",
+          "text": "Flex Trial permite verificarea soluției în viața reală."
+        },
+        {
+          "title": "Suport continuu după achiziție",
+          "text": "4 vizite pe an sunt incluse în perioada de garanție de 2 ani."
+        },
+        {
+          "title": "Respect față de persoană",
+          "text": "Indiferent de vârstă sau statut."
+        }
       ],
       "principlesStrip": "Aceste principii i-au ajutat pe oameni din Germania să poarte aparatele regulat: pentru că funcționează, procesul este transparent și există încredere. Am venit în Moldova să oferim același lucru.",
       "unitronTitle": "De ce Unitron",
       "unitronText": "Am ales aparatele elvețiene Unitron (grupul Sonova) fiindcă rezolvă probleme reale: înțelegerea vorbirii în zgomot, adaptarea la situații diferite și conectarea la tehnologiile moderne. Nu funcții de marketing, ci soluții pentru rezultate.",
       "platforms": [
-        {"label": "Platforma 01", "title": "Smile", "text": "Platformă modernă orientată spre utilizare simplă, conectivitate și adaptare la diferite situații de ascultare.", "badge": "Pentru cei care apreciază simplitatea", "imageAlt": "Aparat auditiv Unitron Smile"},
-        {"label": "Platforma 02", "title": "Vivante", "text": "Platformă concepută pentru o experiență naturală și flexibilă în medii sonore variate.", "badge": "Pentru cei care comunică mult în contexte diferite", "imageAlt": "Aparat auditiv Unitron Vivante"},
-        {"label": "Platforma 03", "title": "Blu", "text": "Platformă orientată spre personalizarea sunetului și conectivitate wireless pe modelele compatibile.", "badge": "Pentru utilizatorii care folosesc frecvent smartphone-ul", "imageAlt": "Aparat auditiv Unitron Blu"}
+        {
+          "label": "Platforma 01",
+          "title": "Smile",
+          "text": "Platformă modernă orientată spre utilizare simplă, conectivitate și adaptare la diferite situații de ascultare.",
+          "badge": "Pentru cei care apreciază simplitatea",
+          "imageAlt": "Aparat auditiv Unitron Smile"
+        },
+        {
+          "label": "Platforma 02",
+          "title": "Vivante",
+          "text": "Platformă concepută pentru o experiență naturală și flexibilă în medii sonore variate.",
+          "badge": "Pentru cei care comunică mult în contexte diferite",
+          "imageAlt": "Aparat auditiv Unitron Vivante"
+        },
+        {
+          "label": "Platforma 03",
+          "title": "Blu",
+          "text": "Platformă orientată spre personalizarea sunetului și conectivitate wireless pe modelele compatibile.",
+          "badge": "Pentru utilizatorii care folosesc frecvent smartphone-ul",
+          "imageAlt": "Aparat auditiv Unitron Blu"
+        }
       ],
       "typesTitle": "Trei tipuri de aparate auditive, alese individual",
       "types": [
-        {"title": "RIC (Receiver in Canal)", "text": "Receptor în canalul auditiv, corpul aparatului în spatele urechii", "features": ["Design compact și discret", "Confort maxim la purtare", "Conectare directă la smartphone", "Acumulatori reîncărcabili"]},
-        {"title": "BTE (Behind the Ear)", "text": "Aparat clasic, purtat complet în spatele urechii", "features": ["Utilizare simplă și fiabilă", "Construcție solidă și durabilă", "Mai multe niveluri de putere și amplificare", "Potrivit pentru persoanele în vârstă"]},
-        {"title": "ITE (intraauriculare)", "text": "Se poziționează complet în interiorul urechii", "features": ["Amprentă individuală după forma urechii", "Aspect vizual foarte discret", "Confortabile împreună cu ochelarii", "Îngrijire zilnică simplă"]}
+        {
+          "title": "RIC (Receiver in Canal)",
+          "text": "Receptor în canalul auditiv, corpul aparatului în spatele urechii",
+          "features": [
+            "Design compact și discret",
+            "Confort maxim la purtare",
+            "Conectare directă la smartphone",
+            "Acumulatori reîncărcabili"
+          ]
+        },
+        {
+          "title": "BTE (Behind the Ear)",
+          "text": "Aparat clasic, purtat complet în spatele urechii",
+          "features": [
+            "Utilizare simplă și fiabilă",
+            "Construcție solidă și durabilă",
+            "Mai multe niveluri de putere și amplificare",
+            "Potrivit pentru persoanele în vârstă"
+          ]
+        },
+        {
+          "title": "ITE ()",
+          "text": "Se poziționează complet în interiorul urechii",
+          "features": [
+            "Amprentă individuală după forma urechii",
+            "Aspect vizual foarte discret",
+            "Confortabile împreună cu ochelarii",
+            "Îngrijire zilnică simplă"
+          ]
+        }
       ],
       "trustEyebrow": "Peste 20 de ani de experiență în Germania",
       "trustText": "La Volmer lucrezi cu o companie cu 20 de ani de experiență și cu aparate care și-au dovedit eficiența. Nu suntem o firmă nouă, apărută pe piață luna trecută. Avem un proces verificat, adaptat pentru prima dată în Moldova.",
@@ -161,16 +279,46 @@
       "title": "Întrebări și răspunsuri",
       "intro": "Răspunsuri clare la întrebările care apar înaintea primei vizite la Volmer.",
       "items": [
-        {"question": "„Nu am nevoie — aud destul de bine”", "answer": "Verificați-vă punându-vă o întrebare simplă: cereți să vi se repete în conversație? Întoarceți urechea mai bună spre interlocutor? Evitați locurile zgomotoase? Dacă răspunsul este da la oricare dintre întrebări, este indicată o evaluare. Este gratuită."},
-        {"question": "„Este scump”", "answer": "Costul depinde de model. Dar cel mai important este că plătiți doar după ce testați aparatul timp de două săptămâni și vă convingeți că vă ajută. Puteți plăti cu cardul, prin transfer sau numerar. Ratele nu sunt disponibile momentan, dar plănuim să adăugăm această opțiune."},
-        {"question": "„Se va vedea că sunt în vârstă”", "answer": "Aparatele moderne sunt aproape imperceptibile. Modelele RIC au receptorul în ureche și corpul compact în spatele urechii. Modelele ITE se află complet în ureche și sunt adaptate formei individuale. Nimeni nu va observa. Este doar un instrument, ca ochelarii."},
-        {"question": "„Încerc, dar dacă nu mă ajută?”", "answer": "Este posibil. Dar veți putea evalua rezultatul în cele două săptămâni de probă Flex Trial. Dacă nu obțineți rezultatul dorit, returnați ambele aparate gratuit, fără penalități. Procesul nostru reduce acest risc prin evaluare corectă și reglaje adaptate vieții dumneavoastră."},
-        {"question": "„Persoana dragă nu va dori să poarte aparatul”", "answer": "Aceasta este teama principală. Dar decizia vine când persoana simte singură rezultatul. De aceea perioada Flex Trial este esențială: două săptămâni în viața reală conving mai mult decât orice cuvinte."},
-        {"question": "„Ce aparate oferiți?”", "answer": "Unitron Smile, Vivante și Blu — trei platforme. RIC, BTE și ITE — trei tipuri. Fiecare combinație funcționează diferit, în funcție de gradul pierderii de auz și de stilul de viață. Recomandarea o facem după evaluare și discuție."},
-        {"question": "„Cât de des sunt necesare vizitele?”", "answer": "Patru vizite pe an sunt gratuite și incluse în garanție. Vizitele suplimentare sunt contra cost, dar mai accesibile decât la concurență. În prima lună pot fi necesare două vizite pentru adaptare."},
-        {"question": "„Cum funcționează garanția?”", "answer": "Garanția este de 2 ani. Dacă aparatul se defectează, îl reparăm sau îl înlocuim gratuit. Dacă aparatul intră în contact cu lichide, analizăm situația. De regulă, aceasta este acoperită de garanție."},
-        {"question": "„Cum conectez aparatul la smartphone?”", "answer": "Depinde de model. Unitron Smile, Vivante și Blu acceptă conectarea prin Bluetooth. Puteți regla volumul, schimba programele și auzi apeluri și muzică direct în aparate. Vă arătăm cum funcționează la evaluare."},
-        {"question": "„Ce se întâmplă dacă pierd aparatul?”", "answer": "Este un risc. Dar aparatele Unitron sunt fiabile, nu niște căști ieftine. Pentru persoanele în vârstă se recomandă adesea BTE: sunt mai vizibile, se poartă în spatele urechii și sunt mai greu de pierdut."}
+        {
+          "question": "„Nu am nevoie — aud destul de bine”",
+          "answer": "Verificați-vă punându-vă o întrebare simplă: cereți să vi se repete în conversație? Întoarceți urechea mai bună spre interlocutor? Evitați locurile zgomotoase? Dacă răspunsul este da la oricare dintre întrebări, este indicată o evaluare. Este gratuită."
+        },
+        {
+          "question": "„Este scump”",
+          "answer": "Costul depinde de model. Dar cel mai important este că plătiți doar după ce testați aparatul timp de două săptămâni și vă convingeți că vă ajută. Puteți plăti cu cardul, prin transfer sau numerar. Ratele nu sunt disponibile momentan, dar plănuim să adăugăm această opțiune."
+        },
+        {
+          "question": "„Se va vedea că sunt în vârstă”",
+          "answer": "Aparatele moderne sunt aproape imperceptibile. Modelele RIC au receptorul în ureche și corpul compact în spatele urechii. Discreția depinde de model și de potrivirea aleasă după evaluarea auzului."
+        },
+        {
+          "question": "„Încerc, dar dacă nu mă ajută?”",
+          "answer": "Este posibil. Dar veți putea evalua rezultatul în cele două săptămâni de probă Flex Trial. Dacă nu obțineți rezultatul dorit, returnați ambele aparate gratuit, fără penalități. Procesul nostru reduce acest risc prin evaluare corectă și reglaje adaptate vieții dumneavoastră."
+        },
+        {
+          "question": "„Persoana dragă nu va dori să poarte aparatul”",
+          "answer": "Aceasta este teama principală. Dar decizia vine când persoana simte singură rezultatul. De aceea perioada Flex Trial este esențială: două săptămâni în viața reală conving mai mult decât orice cuvinte."
+        },
+        {
+          "question": "„Ce aparate oferiți?”",
+          "answer": "Unitron Smile, Vivante și Blu — trei platforme. Pe această pagină prezentăm formatele RIC și BTE. Fiecare combinație funcționează diferit, în funcție de gradul pierderii de auz și de stilul de viață. Recomandarea o facem după evaluare și discuție."
+        },
+        {
+          "question": "„Cât de des sunt necesare vizitele?”",
+          "answer": "Patru vizite pe an sunt gratuite și incluse în garanție. Vizitele suplimentare sunt contra cost, dar mai accesibile decât la concurență. În prima lună pot fi necesare două vizite pentru adaptare."
+        },
+        {
+          "question": "„Cum funcționează garanția?”",
+          "answer": "Garanția este de 2 ani. Dacă aparatul se defectează, îl reparăm sau îl înlocuim gratuit. Dacă aparatul intră în contact cu lichide, analizăm situația. De regulă, aceasta este acoperită de garanție."
+        },
+        {
+          "question": "„Cum conectez aparatul la smartphone?”",
+          "answer": "Depinde de model. Unitron Smile, Vivante și Blu acceptă conectarea prin Bluetooth. Puteți regla volumul, schimba programele și auzi apeluri și muzică direct în aparate. Vă arătăm cum funcționează la evaluare."
+        },
+        {
+          "question": "„Ce se întâmplă dacă pierd aparatul?”",
+          "answer": "Este un risc. Dar aparatele Unitron sunt fiabile, nu niște căști ieftine. Pentru persoanele în vârstă se recomandă adesea BTE: sunt mai vizibile, se poartă în spatele urechii și sunt mai greu de pierdut."
+        }
       ],
       "cta": "Mai aveți întrebări? Programați-vă la o evaluare"
     },
@@ -185,8 +333,7 @@
       "formTitle": "Programați-vă la o consultație gratuită",
       "formIntro": "Alegeți ziua și ora potrivită, iar programarea va fi confirmată imediat.",
       "nameLabel": "Nume și prenume",
-      "phoneLabel": "Telefon",
-        "phonePlaceholder": "Numărul fără prefix",
+      "phonePlaceholder": "Numărul fără prefix",
       "dateLabel": "Data",
       "timeLabel": "Ora",
       "messageLabel": "Mesaj",
@@ -212,7 +359,15 @@
         "calendarLabel": "Alegeți o dată disponibilă",
         "previousMonth": "Luna anterioară",
         "nextMonth": "Luna următoare",
-        "weekdays": ["Lu", "Ma", "Mi", "Jo", "Vi", "Sâ", "Du"],
+        "weekdays": [
+          "Lu",
+          "Ma",
+          "Mi",
+          "Jo",
+          "Vi",
+          "Sâ",
+          "Du"
+        ],
         "loadingAvailability": "Verificăm intervalele disponibile…",
         "availabilityError": "Momentan nu putem încărca disponibilitatea. Vă rugăm să încercați din nou.",
         "selectDate": "Selectați o dată disponibilă pentru a vedea orele.",
@@ -247,19 +402,20 @@
     }
   },
   "HearingAidsPage": {
-    "metaTitle": "Tipuri de aparate auditive Unitron | Volmer",
-    "metaDescription": "Comparați aparate auditive Unitron RIC, BTE și intraauriculare, cu baterii sau reîncărcabile. Aflați cum alegeți forma și funcțiile potrivite la Volmer.",
+    "metaTitle": "Aparate auditive – Unitron | Volmer",
+    "metaDescription": "Aparate auditive Unitron în Moldova: modele RIC și BTE, prețuri comunicate la consultație, evaluarea auzului și reglare individuală la Volmer în Chișinău.",
     "content": {
       "hero": {
         "eyebrow": "TEHNOLOGII AUDITIVE UNITRON",
-        "title": "Aparate auditive Unitron. O alegere potrivită, nu la întâmplare.",
-        "description": "Alegerea unui aparat nu începe cu modele sau prețuri, ci cu o întrebare: în ce situații vă este cel mai greu să auziți? La ședințe, la restaurant sau acasă, cu familia?",
+        "title": "Aparate auditive – Unitron",
+        "description": "La Volmer găsiți aparate auditive Unitron de tip RIC și BTE. Vă explicăm diferențele dintre modele, prețurile configurațiilor disponibile și opțiunile de probă; alegerea și reglarea pornesc de la evaluarea auzului și situațiile în care vă este greu să auziți.",
         "secondary": "Unitron creează aparate care se adaptează vieții dumneavoastră, nu invers. Tehnologii dezvoltate de Sonova, cu peste 20 de ani de inovație în domeniul auzului.",
         "primaryCta": "Catalog aparate auditive",
         "secondaryCta": "Alegeți tipul aparatului",
         "imageAlt": "Aparat auditiv modern Unitron",
         "proof": "Tehnologiile Unitron fac parte din grupul Sonova",
-        "breadcrumb": "Aparate auditive"
+        "breadcrumb": "Aparate auditive",
+        "slogan": "O alegere potrivită, nu la întâmplare."
       },
       "unitron": {
         "title": "Aparate auditive Unitron — tehnologie din ecosistemul Sonova",
@@ -270,7 +426,11 @@
           "Dezvoltare continuă a tehnologiei",
           "Soluții pentru nevoi și stiluri de viață diferite"
         ],
-        "flow": ["Sonova", "Unitron", "Soluții auditive pentru utilizatori"]
+        "flow": [
+          "Sonova",
+          "Unitron",
+          "Soluții auditive pentru utilizatori"
+        ]
       },
       "platforms": {
         "title": "Trei platforme. Același rezultat: auziți ceea ce contează.",
@@ -292,8 +452,8 @@
         }
       },
       "styles": {
-        "title": "RIC, BTE sau intraauricular — alegeți formatul potrivit",
-        "intro": "Forma se alege după evaluarea auzului, o discuție despre viața de zi cu zi și explorarea opțiunilor. Nu există un singur tip «cel mai bun», ci unul potrivit pentru dumneavoastră.",
+        "title": "Aparate auditive RIC și BTE",
+        "intro": "RIC se poartă în spatele urechii, cu receptor în canalul auditiv; BTE se poartă în spatele urechii și transmite sunetul prin tub și oliva potrivită. Discutăm diferențele după evaluarea auzului și rutina dumneavoastră.",
         "note": "Contează nu doar aspectul, ci și rezultatele evaluării auzului, rutina zilnică, dexteritatea și preferințele personale.",
         "whenLabel": "Potrivit dacă:",
         "items": {
@@ -319,16 +479,6 @@
               "Baterii sau acumulator, în funcție de model"
             ],
             "when": "Dacă sunt importante fiabilitatea, simplitatea și controlul facil."
-          },
-          "ite": {
-            "title": "Aparate auditive intraauriculare / personalizate",
-            "description": "Aparatul este realizat după forma individuală a urechii și se poartă în pavilionul auricular.",
-            "benefits": [
-              "Formă personalizată și potrivire confortabilă",
-              "Format compact",
-              "Microfoanele sunt poziționate în ureche"
-            ],
-            "when": "Dacă preferați o formă personalizată și compactă. Recomandarea depinde de rezultatele evaluării auzului."
           }
         }
       },
@@ -365,7 +515,11 @@
       "connectivity": {
         "title": "Aparate auditive Bluetooth și conectarea la telefon",
         "description": "În funcție de model și compatibilitate, aparatele moderne Unitron pot permite conectarea la smartphone pentru apeluri, streaming audio și control prin aplicație.",
-        "flow": ["Telefon", "Aparat auditiv", "Aplicație"],
+        "flow": [
+          "Telefon",
+          "Aparat auditiv",
+          "Aplicație"
+        ],
         "note": "Compatibilitatea diferă în funcție de aparat, telefon și versiunea sistemului de operare."
       },
       "personalization": {
@@ -411,7 +565,7 @@
         "title": "Peste 20 de ani de inovație într-un singur brand",
         "text": "Unitron face parte din grupul internațional Sonova, specializat în soluții pentru auz. De peste 20 de ani, Unitron dezvoltă tehnologii pentru rezultate relevante în viața de zi cu zi.",
         "points": [
-          "Soluții pentru nevoi diferite — de la Smile la Blu și de la RIC la aparate intraauriculare.",
+          "Soluții pentru nevoi diferite — de la Smile la Blu și de la RIC la aparate .",
           "Standarde internaționale de calitate și dezvoltare continuă a tehnologiei.",
           "Suport, reglaje și actualizări în funcție de experiența de utilizare."
         ]
@@ -609,9 +763,22 @@
     "contactPreference": "Cum preferați să vă contactăm?",
     "country": "Țara în care vă aflați",
     "beneficiary": "Pentru cine este solicitarea?",
-    "methods": {"whatsapp": "WhatsApp", "viber": "Viber", "telegram": "Telegram", "call": "Apel"},
-    "beneficiaries": {"self": "Pentru mine", "parent": "Pentru un părinte"},
-    "errors": {"required": "Completați acest câmp.", "invalid_name": "Introduceți un nume valid.", "invalid_phone": "Introduceți un număr internațional, de exemplu +373 79 331 839.", "invalid_country": "Introduceți o țară validă."},
+    "methods": {
+      "whatsapp": "WhatsApp",
+      "viber": "Viber",
+      "telegram": "Telegram",
+      "call": "Apel"
+    },
+    "beneficiaries": {
+      "self": "Pentru mine",
+      "parent": "Pentru un părinte"
+    },
+    "errors": {
+      "required": "Completați acest câmp.",
+      "invalid_name": "Introduceți un nume valid.",
+      "invalid_phone": "Introduceți un număr internațional, de exemplu +373 79 331 839.",
+      "invalid_country": "Introduceți o țară validă."
+    },
     "validationError": "Verificați datele marcate și încercați din nou.",
     "notConfigured": "Formularul nu poate transmite solicitări momentan: destinația nu este configurată. Datele nu au fost trimise. Folosiți una dintre opțiunile directe de contact.",
     "sendFailed": "Solicitarea nu a fost confirmată. Datele introduse au rămas în formular. Încercați din nou sau contactați-ne direct.",
@@ -686,27 +853,54 @@
       "title": "Politica de confidențialitate",
       "description": "Cum sunt folosite datele introduse în formularul de programare Volmer.",
       "sections": [
-        {"title": "Date introduse pentru programare", "text": "Formularul solicită numele, prenumele, numărul de telefon, data și ora alese, precum și un mesaj opțional. Aceste informații sunt folosite pentru crearea și gestionarea programării. Vă rugăm să nu includeți informații medicale sensibile în mesaj."},
-        {"title": "Gestionarea programării", "text": "Programarea este gestionată prin Google Calendar. Formularul verifică disponibilitatea și, la confirmare, creează o intrare în calendar. Dacă aveți întrebări despre o programare, ne puteți contacta folosind datele de mai jos."},
-        {"title": "Preferințe și servicii externe", "text": "Alegerea pentru categoriile opționale este păstrată local în browser. Harta Google de pe pagina principală nu se încarcă înainte de acordul pentru conținut extern. În prezent, site-ul nu are instalate instrumente de analiză sau publicitate."}
+        {
+          "title": "Date introduse pentru programare",
+          "text": "Formularul solicită numele, prenumele, numărul de telefon, data și ora alese, precum și un mesaj opțional. Aceste informații sunt folosite pentru crearea și gestionarea programării. Vă rugăm să nu includeți informații medicale sensibile în mesaj."
+        },
+        {
+          "title": "Gestionarea programării",
+          "text": "Programarea este gestionată prin Google Calendar. Formularul verifică disponibilitatea și, la confirmare, creează o intrare în calendar. Dacă aveți întrebări despre o programare, ne puteți contacta folosind datele de mai jos."
+        },
+        {
+          "title": "Preferințe și servicii externe",
+          "text": "Alegerea pentru categoriile opționale este păstrată local în browser. Harta Google de pe pagina principală nu se încarcă înainte de acordul pentru conținut extern. În prezent, site-ul nu are instalate instrumente de analiză sau publicitate."
+        }
       ]
     },
     "cookies": {
       "title": "Cookie-uri și preferințe",
       "description": "Cum funcționează preferințele de confidențialitate și conținutul extern pe site-ul Volmer.",
       "sections": [
-        {"title": "Alegerea dumneavoastră", "text": "Site-ul păstrează local în browser versiunea și momentul alegerii dumneavoastră, împreună cu starea categoriilor Analiză și Marketing. Categoria Necesară rămâne activă. Puteți schimba sau refuza categoriile opționale din Setări cookie, în footer."},
-        {"title": "Harta Google", "text": "Harta încorporată este blocată inițial. Dacă permiteți conținutul extern, browserul încarcă harta Google. Linkul separat pentru indicații deschide serviciul Google Maps numai dacă alegeți să îl accesați."},
-        {"title": "Instrumente opționale", "text": "În prezent nu sunt instalate instrumente de analiză a traficului sau de publicitate. Categoriile opționale există pentru controlul utilizatorului și pentru eventuale actualizări viitoare ale site-ului."}
+        {
+          "title": "Alegerea dumneavoastră",
+          "text": "Site-ul păstrează local în browser versiunea și momentul alegerii dumneavoastră, împreună cu starea categoriilor Analiză și Marketing. Categoria Necesară rămâne activă. Puteți schimba sau refuza categoriile opționale din Setări cookie, în footer."
+        },
+        {
+          "title": "Harta Google",
+          "text": "Harta încorporată este blocată inițial. Dacă permiteți conținutul extern, browserul încarcă harta Google. Linkul separat pentru indicații deschide serviciul Google Maps numai dacă alegeți să îl accesați."
+        },
+        {
+          "title": "Instrumente opționale",
+          "text": "În prezent nu sunt instalate instrumente de analiză a traficului sau de publicitate. Categoriile opționale există pentru controlul utilizatorului și pentru eventuale actualizări viitoare ale site-ului."
+        }
       ]
     },
     "terms": {
       "title": "Termeni și condiții",
       "description": "Informații practice despre utilizarea site-ului Volmer și solicitarea unei programări.",
       "sections": [
-        {"title": "Informațiile de pe site", "text": "Site-ul prezintă informații despre evaluarea auzului, aparate auditive și serviciile Volmer. Pentru recomandări individuale și disponibilitatea aparatelor, discutați direct cu echipa Volmer."},
-        {"title": "Programarea online", "text": "Puteți alege o dată și o oră disponibile în formularul de pe pagina principală. După trimiterea cu succes, site-ul afișează confirmarea programării. Dacă trebuie să modificați o programare, contactați-ne telefonic sau prin email."},
-        {"title": "Contact și locație", "text": "Ne găsiți în Chișinău, la Str. Mitropolit Varlaam 69. Datele de contact actuale sunt afișate mai jos. Pentru orice neclaritate despre serviciile prezentate, vă rugăm să ne contactați."}
+        {
+          "title": "Informațiile de pe site",
+          "text": "Site-ul prezintă informații despre evaluarea auzului, aparate auditive și serviciile Volmer. Pentru recomandări individuale și disponibilitatea aparatelor, discutați direct cu echipa Volmer."
+        },
+        {
+          "title": "Programarea online",
+          "text": "Puteți alege o dată și o oră disponibile în formularul de pe pagina principală. După trimiterea cu succes, site-ul afișează confirmarea programării. Dacă trebuie să modificați o programare, contactați-ne telefonic sau prin email."
+        },
+        {
+          "title": "Contact și locație",
+          "text": "Ne găsiți în Chișinău, la Str. Mitropolit Varlaam 69. Datele de contact actuale sunt afișate mai jos. Pentru orice neclaritate despre serviciile prezentate, vă rugăm să ne contactați."
+        }
       ]
     }
   },

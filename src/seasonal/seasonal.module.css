@@ -1,0 +1,50 @@
+.experience { pointer-events: none; }
+.heroTrim { position: absolute; z-index: 3; pointer-events: none; }
+.trimTop { position: absolute; pointer-events: none; filter: drop-shadow(0 8px 7px rgba(10,31,21,.2)); }
+.trimTop { top: -14px; left: -12px; right: -12px; height: 92px; overflow: hidden; }
+.trimTop img { position: absolute; top: -32px; left: 0; display: block; width: 100%; height: 145px; }
+.trimTop::after { content: ''; position: absolute; inset: 27px 4% 8px; background: radial-gradient(circle at 7% 47%,rgba(255,218,142,.75) 0 3px,transparent 14px),radial-gradient(circle at 23% 55%,rgba(255,218,142,.65) 0 2px,transparent 12px),radial-gradient(circle at 39% 42%,rgba(255,218,142,.8) 0 3px,transparent 14px),radial-gradient(circle at 55% 50%,rgba(255,218,142,.7) 0 2px,transparent 13px),radial-gradient(circle at 72% 44%,rgba(255,218,142,.7) 0 3px,transparent 14px),radial-gradient(circle at 90% 53%,rgba(255,218,142,.8) 0 2px,transparent 12px); filter: blur(2px); mix-blend-mode: screen; animation: lightBreathe 5s ease-in-out 1.5s infinite alternate; }
+.heroHp .trimTop { top: -44px; }
+.heroDiaspora .trimTop { top: -12px; height: 58px; }
+.heroDiaspora .trimTop img { top: -24px; height: 112px; }
+.heroTrim:not(.ready) .trimTop { opacity: 0; }
+.ready .trimTop { animation: garlandArrive 1.45s cubic-bezier(.23,1,.32,1) both; }
+.frostLeft,.frostRight,.stormLeft,.stormRight { position: fixed; top: 0; bottom: 0; width: clamp(38px,8vw,110px); z-index: 2; pointer-events: none; }
+.frostLeft,.frostRight { background: url('/seasonal/frost-edge.svg') left top / 100% 840px repeat-y; opacity: .85; }
+.frostLeft,.stormLeft { left: 0; }
+.frostRight,.stormRight { right: 0; transform: scaleX(-1); }
+.stormLeft,.stormRight { top: -80px; bottom: -80px; width: clamp(30px,7vw,100px); background: repeating-linear-gradient(155deg,transparent 0 25px,rgba(160,207,236,.25) 27px,rgba(220,243,255,.45) 29px,transparent 33px,transparent 62px); -webkit-mask-image: linear-gradient(90deg,#000,transparent); mask-image: linear-gradient(90deg,#000,transparent); opacity: .65; animation: blizzard 4.5s linear infinite; }
+.snow { position: fixed; inset: 0; z-index: 4; pointer-events: none; }
+.santaFlyby { position: fixed; top: 0; left: 0; z-index: 7; width: 116px; height: auto; opacity: 0; pointer-events: none; filter: drop-shadow(0 7px 8px rgba(9,27,49,.3)) drop-shadow(0 0 9px rgba(255,218,133,.32)); will-change: transform, opacity; }
+.santaFlyby svg { display: block; width: 100%; height: auto; overflow: visible; }
+.gift { position: absolute; z-index: 5; pointer-events: none; background-position: center; background-size: contain; background-repeat: no-repeat; filter: drop-shadow(0 10px 10px rgba(8,22,51,.2)); animation: levitate 4.6s cubic-bezier(.45,0,.55,1) infinite alternate; transform-origin: 50% 62%; }
+.giftBlue { background-image: url('/seasonal/gift.svg'); }
+.giftEmerald { background-image: url('/seasonal/gift-emerald.svg'); }
+.giftRuby { background-image: url('/seasonal/gift-ruby.svg'); }
+.snowBank { position: absolute; z-index: 2; height: 44px; pointer-events: none; background: radial-gradient(ellipse at 18% 100%,rgba(255,255,255,.97) 0 15%,rgba(232,244,255,.92) 35%,transparent 72%),radial-gradient(ellipse at 60% 110%,rgba(248,252,255,.95) 0 19%,rgba(215,233,248,.82) 43%,transparent 76%),linear-gradient(180deg,transparent 38%,rgba(210,230,248,.38) 82%,rgba(250,253,255,.88)); filter: drop-shadow(0 3px 4px rgba(72,114,151,.12)); opacity: .9; }
+.snowBank::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 22% 92%,rgba(255,255,255,.94) 0 13%,transparent 57%),radial-gradient(ellipse at 74% 95%,rgba(248,252,255,.88) 0 17%,transparent 62%); }
+.snowBankWide { height: 50px; }
+.snowBankSoft { height: 34px; opacity: .74; }
+.snowBankCrystals { height: 44px; background: radial-gradient(ellipse at 30% 100%,rgba(255,255,255,.94) 0 15%,transparent 64%),radial-gradient(ellipse at 75% 100%,rgba(230,243,255,.9) 0 18%,transparent 65%),linear-gradient(180deg,transparent 55%,rgba(204,228,247,.6)); }
+.paused * { animation: none !important; transition: none !important; }
+.paused .trimTop::after { animation: none !important; opacity: .3; }
+.paused .trimTop { opacity: 1; translate: 0 0; scale: 1; }
+@keyframes garlandArrive { from { opacity: 0; translate: 0 -24px; scale: .98; } to { opacity: 1; translate: 0 0; scale: 1; } }
+@keyframes lightBreathe { from { opacity: .18; } to { opacity: .65; } }
+@keyframes levitate { from { transform: translate3d(0,10px,0) rotate(-7deg); } to { transform: translate3d(4px,-20px,0) rotate(7deg); } }
+@keyframes blizzard { from { background-position: 0 0; opacity: .38; } to { background-position: 0 115px; opacity: .75; } }
+@media (max-width: 700px) {
+  .trimTop { top: -7px; left: -3px; right: -3px; height: 55px; }
+  .trimTop img { top: -16px; height: 80px; }
+  .trimTop::after { display: none; }
+  .heroHp .trimTop { top: -23px; }
+  .heroDiaspora .trimTop { top: -8px; height: 43px; }
+  .heroDiaspora .trimTop img { top: -15px; height: 82px; }
+  .gift { filter: drop-shadow(0 5px 7px rgba(8,22,51,.18)); }
+  .santaFlyby { width: 84px; }
+  .snowBank { height: 27px; opacity: .68; }
+  .snowBankWide,.snowBankCrystals { height: 32px; }
+  .frostLeft,.frostRight { width: 28px; opacity: .63; }
+  .stormLeft,.stormRight { width: 25px; opacity: .5; }
+}
+@media (prefers-reduced-motion: reduce) { .experience *,.experience .trimTop::after { animation: none !important; transition: none !important; } }

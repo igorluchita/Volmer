@@ -14,6 +14,8 @@ import { StructuredData } from "@/components/structured-data";
 import { ConsentProvider } from "@/components/consent/ConsentProvider";
 import {QuickContactLinks} from '@/components/quick-contact-links';
 import {GoogleTagManagerBody, GoogleTagManagerHead} from '@/components/google-tag-manager';
+import {seasonalConfig} from '@/seasonal/SeasonalConfig';
+import {SeasonalOverlay} from '@/seasonal/SeasonalOverlay';
 import '../globals.css';
 import '../home-hero.css';
 import '../home-page.css';
@@ -91,6 +93,7 @@ export default async function LocaleLayout({
         <main id="content" tabIndex={-1}>{children}</main>
         <Footer />
         <QuickContactLinks />
+        {seasonalConfig.enabled && <SeasonalOverlay locale={locale as 'ro' | 'ru'} />}
       </div>
       </ConsentProvider>
     </NextIntlClientProvider>

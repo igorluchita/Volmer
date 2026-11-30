@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 142" aria-hidden="true">
+<defs>
+ <linearGradient id="box" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#EE6A7C"/><stop offset=".46" stop-color="#BE2343"/><stop offset="1" stop-color="#751D36"/></linearGradient>
+ <linearGradient id="side" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#751D36"/><stop offset="1" stop-color="#3D1525"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9B6726"/><stop offset=".32" stop-color="#FFF1D0"/><stop offset=".57" stop-color="#FFD76A"/><stop offset="1" stop-color="#AB7829"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<ellipse cx="66" cy="132" rx="54" ry="7" fill="#3D1525" opacity=".25" filter="url(#shadow)"/>
+<path d="M14 44 L76 33 L116 47 L54 59Z" fill="#81DFFF" stroke="#C8DAEF" stroke-width="1"/>
+<path d="M14 44 L54 59 L54 126 L14 110Z" fill="url(#box)"/>
+<path d="M54 59 L116 47 L116 111 L54 126Z" fill="url(#side)"/>
+<path d="M14 52 L54 67 L116 54" fill="none" stroke="#F8FBFF" opacity=".22"/>
+<path d="M40 40 L49 39 L93 45 L83 47Z" fill="url(#gold)"/>
+<path d="M60 36 L70 34 L103 50 L94 52Z" fill="url(#gold)"/>
+<path d="M37 53 L48 57 L48 123 L37 119Z" fill="url(#gold)"/>
+<path d="M83 54 L95 51 L95 115 L83 118Z" fill="url(#gold)"/>
+<path d="M30 33 C17 22 28 12 43 21 C53 27 59 39 62 44 C41 44 35 39 30 33Z" fill="url(#gold)" stroke="#FFF1D0" stroke-width="1.5"/>
+<path d="M87 33 C101 20 91 10 77 18 C69 22 64 37 62 44 C78 44 82 38 87 33Z" fill="url(#gold)" stroke="#FFF1D0" stroke-width="1.5"/>
+<path d="M60 43 C51 31 42 28 34 27 M64 42 C75 27 81 25 87 25" fill="none" stroke="#FFF1D0" stroke-opacity=".7"/>
+<path d="M61 41 C55 21 64 14 68 21 C72 29 66 39 61 45" fill="#E8C67B" stroke="#FFF1D0"/>
+<path d="M20 63 L25 65 M23 67 L22 61 M105 70 L110 69 M108 73 L107 66" stroke="#81DFFF" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="25" cy="65" r="1" fill="#FFF1D0"/><circle cx="107" cy="69" r="1" fill="#FFF1D0"/>
+</svg>

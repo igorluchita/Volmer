@@ -1,5 +1,5 @@
 export const unitronPlatforms = ["smile", "vivante", "blu"] as const;
-export const hearingAidCategories = ["ric", "bte", "ite"] as const;
+export const hearingAidCategories = ["ric", "bte"] as const;
 export const hearingAidBenefits = [
   "conversations",
   "automatic",

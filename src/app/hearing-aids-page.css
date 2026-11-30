@@ -350,3 +350,38 @@
  .catalog-page :is(#catalog,#technology,#tipuri,#culori,#accesorii) .catalog-heading>p:last-child{font-size:17px}
 }
 @media(max-width:700px){.catalog-page:lang(ru) :is(#catalog,#technology,#tipuri,#culori,#accesorii) .catalog-heading h2{font-size:clamp(28px,7.5vw,32px)}}
+
+/* The RIC/BTE comparison shares rows so both cards stay aligned in either language. */
+.catalog-page .compact-types {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 24px;
+  row-gap: 0;
+}
+.catalog-page .compact-types > article {
+  display: grid;
+  grid-row: span 5;
+  grid-template-rows: subgrid;
+  padding: 24px;
+}
+.catalog-page .compact-types .aids-type-image {
+  grid-row: 1;
+  width: calc(100% + 48px);
+  margin: -24px -24px 0;
+  aspect-ratio: 1.6;
+}
+.catalog-page .compact-types h3 { grid-row: 2; margin: 24px 0 12px; }
+.catalog-page .compact-types > article > p:not(.aids-when) { grid-row: 3; margin: 0; }
+.catalog-page .compact-types ul { grid-row: 4; align-content: start; margin: 22px 0; gap: 10px; }
+.catalog-page .compact-types li { padding-left: 0; align-items: baseline; }
+.catalog-page .compact-types li::before { content: none; }
+.catalog-page .compact-types li svg { align-self: start; margin-top: 3px; }
+.catalog-page .compact-types .aids-when { grid-row: 5; margin: 0; padding-top: 16px; }
+@media (max-width: 700px) {
+  .catalog-page .compact-types { grid-template-columns: minmax(0, 1fr); row-gap: 20px; }
+  .catalog-page .compact-types > article { display: flex; grid-row: auto; padding: 20px; }
+  .catalog-page .compact-types .aids-type-image {
+    width: calc(100% + 40px);
+    margin: -20px -20px 0;
+    aspect-ratio: 1.4;
+  }
+}
