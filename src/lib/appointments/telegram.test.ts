@@ -5,6 +5,7 @@ import type { AppointmentInput } from "./validation";
 const input: AppointmentInput = {
   name: "Ana Popescu",
   phone: "+37379331839",
+  locale: "ro",
   appointmentFor: "parent",
   date: "2027-01-04",
   time: "09:00",

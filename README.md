@@ -1,30 +1,36 @@
 # Volmer
 
-Website Next.js bilingv (română/rusă) pentru Volmer, rulat ca aplicație Node.js. Programările din homepage sunt confirmate prin Google Calendar.
+Website Next.js bilingv în română și rusă pentru Volmer, cu programări online, catalogul de aparate auditive și centrul operațional VolmerAdmin.
 
-## Dezvoltare
+## Rulare locală
 
 ```bash
-npm install
+npm ci
 cp .env.example .env.local
 npm run dev
 ```
 
-Datele comerciale se modifică în `src/config/site.ts`, traducerile în `src/messages`, iar imaginile în `public/images`.
+Pentru funcționalități de programare, voucher și portal, configurează variabile locale cu valori fictive și o bază MariaDB locală; detaliile sunt în [ghidul de dezvoltare](docs/DEVELOPMENT.md) și [configurație](docs/CONFIGURATION.md). Nu pune secrete în fișiere urmărite de Git.
 
-## Deployment
+## VolmerAdmin și backend
 
-Aplicația necesită hosting cu runtime Node.js compatibil cu versiunea Next.js instalată. Rulează `npm run build`, apoi pornește aplicația cu `npm start` (echivalent cu `next start`). Setează domeniul și variabilele de mediu necesare în panoul hostingului; nu publica fișiere `.env`.
+Portalul intern este la `/volmeradmin/`, este neindexabil și are rolurile SYSAdmin, Admin, Acustic și Reception. Datele operaționale active folosesc în continuare rutele Next.js/MariaDB existente. Integrarea pregătită spre Django REST Framework este un BFF server-side, dezactivat implicit; nu activează și nu migrează date de producție.
 
-`npm run seo:audit` verifică paginile prerenderizate și semnalele SEO generate la build. Pentru programările Google Calendar vezi pașii de configurare din `deployment/README-UPLOAD.md`.
-# SEO Local Volmer
+Contractul comun canonic, încă propus pentru revizuirea backendului, se află în [docs/contracts/volmeradmin-api.openapi.yaml](docs/contracts/volmeradmin-api.openapi.yaml). Tipurile se regenerează cu `npm run openapi:generate`; documentația completă este indexată în [docs/ONBOARDING.md](docs/ONBOARDING.md).
 
-După lansare:
+## Testare și publicare
 
-1. Creează și verifică Google Business Profile cu numele Volmer, categoria relevantă pentru aparate auditive, adresa, telefonul, programul și website-ul identice cu site-ul. Adaugă fotografii reale, descrierea completă și serviciile oferite.
-2. Creează proprietatea Google Search Console, verifică domeniul și trimite `sitemap.xml`. Urmărește rapoartele Pages, Core Web Vitals și Performance, interogările și folosește URL Inspection pentru paginile importante.
-3. Confirmă locația și indicațiile în Google Maps.
-4. Configurează Bing Places și, opțional, Apple Business Connect.
-5. Menține peste tot NAP identic: Volmer, Str. Mitropolit Varlaam 69, Chișinău, 079 331 839.
+```bash
+npm run openapi:check
+npm run typecheck
+npm test
+npm run lint
+npm run i18n:check
+npm run build
+```
 
-Nu se creează sau automatizează profilurile locale din cod. Dacă GA4 este activat, se pot măsura fără date personale clickurile pe telefon, email, Google Maps, CTA pentru aparate auditive, vizualizarea articolului și categoria blogului.
+Nu se publică automat. Urmează [procedura de deployment](docs/DEPLOYMENT.md) și obține aprobarea explicită înainte de orice publicare în producție.
+
+## Paginile publice
+
+Rutele bilingve, politica de catalog și procedurile SEO sunt documentate în `docs/catalog.md` și în `docs/SEO Local Volmer.md` (dacă fișierul este prezent). Nu modifica afirmațiile comerciale sau medicale fără verificarea sursei.

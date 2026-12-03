@@ -13,7 +13,9 @@ import { siteConfig } from "@/config/site";
 import { StructuredData } from "@/components/structured-data";
 import { ConsentProvider } from "@/components/consent/ConsentProvider";
 import {QuickContactLinks} from '@/components/quick-contact-links';
-import {GoogleTagManagerBody, GoogleTagManagerHead} from '@/components/google-tag-manager';
+import {GoogleTagManagerBody} from '@/components/google-tag-manager';
+import {createGoogleTagManagerBootstrap} from '@/lib/google-consent';
+import Script from 'next/script';
 import {seasonalConfig} from '@/seasonal/SeasonalConfig';
 import {SeasonalOverlay} from '@/seasonal/SeasonalOverlay';
 import '../globals.css';
@@ -77,10 +79,15 @@ export default async function LocaleLayout({
   if (!routing.locales.includes(locale as "ro" | "ru")) notFound();
   setRequestLocale(locale);
   const common = await getTranslations({ locale, namespace: "Common" });
+  const gtmBootstrap = createGoogleTagManagerBootstrap();
   return (
     <html lang={locale}>
-      <head><GoogleTagManagerHead /></head>
       <body>
+    <Script
+      id="volmer-gtm-consent-bootstrap"
+      strategy="beforeInteractive"
+      dangerouslySetInnerHTML={{__html: gtmBootstrap.replace(/</g, '\\u003c')}}
+    />
     <GoogleTagManagerBody />
     <NextIntlClientProvider messages={await getMessages()}>
       <ConsentProvider>

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type FormEvent } from "react";
+import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
 import { ArrowLeft, ArrowRight, CheckCircle2, LoaderCircle, Phone } from "lucide-react";
 import { siteConfig } from "@/config/site";
@@ -11,7 +12,7 @@ import { appointmentPhoneCountries, type AppointmentPhoneCountryCode } from "@/c
 
 type MonthAvailability = Record<string, string[]>;
 type AvailabilityState = { requestKey: string; availability: MonthAvailability; failed: boolean };
-type BookingSuccess = { date: string; time: string };
+type BookingSuccess = { date: string; time: string; voucherPublicId: string; voucherCode: string };
 
 function alignBookingCard(card: HTMLElement | null, behavior: ScrollBehavior) {
   if (!card) return;
@@ -48,6 +49,7 @@ export function ContactRequestForm() {
   const cardRef = useRef<HTMLElement>(null);
   const formRef = useRef<HTMLFormElement>(null);
   const initialRenderRef = useRef(true);
+  const bookingRequestIdRef = useRef("");
   const loadingMonth = availabilityState.requestKey !== requestKey;
   const availabilityFailed = !loadingMonth && availabilityState.failed;
   const availability = loadingMonth ? {} : availabilityState.availability;
@@ -183,15 +185,18 @@ export function ContactRequestForm() {
     if (step !== 3 || !selectedDate || !selectedTime || submitting) return;
     setSubmitting(true);
     setSubmitError("");
+    if (!bookingRequestIdRef.current) bookingRequestIdRef.current = crypto.randomUUID();
     const payload = {
       name,
       phone,
       phoneCountryCode,
+      locale: locale === "ru" ? "ru" : "ro",
       appointmentFor,
       date: selectedDate,
       time: selectedTime,
       message: "",
       website: honeypot,
+      bookingRequestId: bookingRequestIdRef.current,
     };
 
     try {
@@ -200,9 +205,10 @@ export function ContactRequestForm() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),
       });
-      const result = await response.json() as { error?: string; date?: string; time?: string };
+      const result = await response.json() as { error?: string; date?: string; time?: string; voucher?: { publicId: string; code: string } };
       if (!response.ok) {
         if (result.error === "slot_unavailable") {
+          bookingRequestIdRef.current = "";
           setSubmitError(booking("slotConflict"));
           setSelectedTime("");
           setStep(2);
@@ -216,7 +222,17 @@ export function ContactRequestForm() {
         }
         return;
       }
-      setSuccess({ date: result.date ?? selectedDate, time: result.time ?? selectedTime });
+      const voucherPublicId = result.voucher?.publicId;
+      if (voucherPublicId) {
+        window.location.assign(`/cupoane/${encodeURIComponent(voucherPublicId)}/?lang=${locale === "ru" ? "ru" : "ro"}`);
+        return;
+      }
+      setSuccess({
+        date: result.date ?? selectedDate,
+        time: result.time ?? selectedTime,
+        voucherPublicId: result.voucher?.publicId ?? "",
+        voucherCode: result.voucher?.code ?? "",
+      });
     } catch {
       setSubmitError(booking("submitError"));
     } finally {
@@ -226,6 +242,7 @@ export function ContactRequestForm() {
 
   function resetBooking() {
     setSuccess(null);
+    bookingRequestIdRef.current = "";
     setSelectedDate("");
     setSelectedTime("");
     setStep(1);
@@ -288,6 +305,14 @@ export function ContactRequestForm() {
             }).format(new Date(`${success.date}T12:00:00Z`)),
             time: success.time,
           })}</p>
+          {success.voucherPublicId && <div className="booking-voucher-notice">
+            <strong>{booking("voucherTitle")}</strong>
+            <span>{booking("voucherCodeLabel")}: <b>{success.voucherCode}</b></span>
+            <span>{booking("voucherExpiry")}</span>
+            <Link href={`/cupoane/${encodeURIComponent(success.voucherPublicId)}/?lang=${locale === "ru" ? "ru" : "ro"}`}>
+              {booking("openVoucher")}
+            </Link>
+          </div>}
           <p className="booking-confirmed-reminder">{booking("confirmedReminder")}</p>
           <p className="booking-phone-prompt">{booking("phonePrompt")}</p>
           <a className="booking-phone" href={`tel:${siteConfig.phoneInternational}`}>

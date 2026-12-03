@@ -124,6 +124,10 @@
 .hp-contact-form .hp-button[data-loading="true"] { background: var(--hp-navy-mid); color: #fff; }
 .booking-submit-spinner { animation: booking-calendar-spin 900ms linear infinite; }
 .booking-privacy-note { display: block; margin: -7px 0 0; text-align: center; }
+.booking-voucher-notice { display: grid; gap: 7px; margin: 18px 0; padding: 15px; border: 1px solid #e8c878; border-radius: 14px; background: linear-gradient(135deg,#fffaf0,#f5f8fc); color: var(--hp-navy-dark); font-size: 14px; }
+.booking-voucher-notice strong { color: #805b12; font-size: 16px; }
+.booking-voucher-notice b { letter-spacing: .06em; }
+.booking-voucher-notice a { width: fit-content; margin-top: 4px; color: #174f7b; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 .booking-calendar-heading button:focus-visible,
 .booking-day:focus-visible,
 .booking-time:focus-visible,

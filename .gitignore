@@ -7,3 +7,4 @@ deployment/volmer-app/
 deployment/.volmer-app-stage-*/
 deployment
 deploy.md
+.env.local

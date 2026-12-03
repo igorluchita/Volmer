@@ -22,6 +22,7 @@ const input = {
   name: "Ana Popescu",
   phone: "079 331 839",
   phoneCountryCode: "+373",
+  locale: "ro" as const,
   appointmentFor: "self" as const,
   date: "2027-01-04",
   time: "09:00",
@@ -38,6 +39,7 @@ describe("appointment requests", () => {
     expect(normalizeInternationalPhone("+44 7700 900123", "+49")).toBe("");
     expect(validateAppointmentInput(input)?.phone).toBe("+37379331839");
     expect(validateAppointmentInput({ ...input, name: "<script>" })).toBeNull();
+    expect(validateAppointmentInput({ ...input, locale: "en" })).toBeNull();
     expect(validateAppointmentInput({ ...input, message: "x".repeat(1001) })).toBeNull();
     expect(validateAppointmentInput({ ...input, time: "13:00" })?.time).toBe("13:00");
   });
@@ -61,13 +63,15 @@ describe("appointment requests", () => {
   it("creates a uniquely identified Volmer event with local timezone and booking details", async () => {
     const calendar = fakeCalendar();
     const validatedInput = validateAppointmentInput(input)!;
-    const slot = await bookAppointment(calendar, validatedInput, future);
+    const slot = await bookAppointment(calendar, validatedInput, future, "", "testVoucherPublicId123456789012345678901234567890123456");
     const event = calendar.drafts[0];
     expect(slot.time).toBe("09:00");
     expect(event.id).toMatch(/^[0-9a-v]{52}$/);
     expect(event.summary).toBe("Consultație Volmer — Ana Popescu");
     expect(event.description).toContain("Telefon: +37379331839");
+    expect(event.description).toContain("Limba: ro");
     expect(event.description).toContain("Programarea este pentru: mine");
+    expect(event.description).toContain("Voucher: https://volmer.md/cupoane/testVoucherPublicId123456789012345678901234567890123456/?lang=ro");
     expect(event.description).toContain("Sursa: volmer.md");
     expect(event.location).toContain("Str. Mitropolit Varlaam 69");
     expect(event.start.timeZone).toBe("Europe/Chisinau");

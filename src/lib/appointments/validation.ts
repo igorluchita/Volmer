@@ -4,6 +4,7 @@ import { appointmentPhoneCountries, type AppointmentPhoneCountryCode } from "@/c
 export type AppointmentInput = {
   name: string;
   phone: string;
+  locale: "ro" | "ru";
   appointmentFor: "self" | "parent";
   date: string;
   time: string;
@@ -16,12 +17,13 @@ export function validateAppointmentInput(value: unknown): AppointmentInput | nul
   const name = cleanName(data.name);
   const phoneCountryCode = isPhoneCountryCode(data.phoneCountryCode) ? data.phoneCountryCode : "";
   const phone = normalizeInternationalPhone(data.phone, phoneCountryCode as AppointmentPhoneCountryCode | "");
+  const locale = data.locale === "ro" || data.locale === "ru" ? data.locale : "";
   const appointmentFor = data.appointmentFor === "self" || data.appointmentFor === "parent" ? data.appointmentFor : "";
   const date = typeof data.date === "string" && parseIsoDate(data.date) ? data.date : "";
   const time = typeof data.time === "string" && /^(?:09|10|11|12|13|14|15|16|17):00$/.test(data.time) ? data.time : "";
   const message = typeof data.message === "string" ? data.message.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, "").trim() : "";
-  if (!name || !phone || !appointmentFor || !date || !time || message.length > 1000) return null;
-  return { name, phone, appointmentFor, date, time, message };
+  if (!name || !phone || !locale || !appointmentFor || !date || !time || message.length > 1000) return null;
+  return { name, phone, locale, appointmentFor, date, time, message };
 }
 
 function cleanName(value: unknown): string {

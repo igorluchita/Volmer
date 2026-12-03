@@ -1,6 +1,8 @@
 import { appointmentConfig } from "../../config/appointments";
 
 export type BusyEvent = {
+  id?: string | null;
+  description?: string | null;
   start?: { dateTime?: string | null; date?: string | null } | null;
   end?: { dateTime?: string | null; date?: string | null } | null;
   status?: string | null;

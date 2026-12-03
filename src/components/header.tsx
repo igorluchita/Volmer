@@ -39,9 +39,13 @@ function navigationItems(locale: EditorialLocale): NavItem[] {
 }
 
 export function Header() {
-  const t = useTranslations("Nav");
   const locale = useLocale() as EditorialLocale;
   const path = usePathname();
+  return <HeaderForRoute key={`${locale}:${path}`} locale={locale} path={path} />;
+}
+
+function HeaderForRoute({ locale, path }: { locale: EditorialLocale; path: string }) {
+  const t = useTranslations("Nav");
   const items = navigationItems(locale);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileGroup, setMobileGroup] = useState<NavKey | null>(null);
@@ -65,13 +69,6 @@ export function Header() {
     observer.observe(topbar);
     return () => observer.disconnect();
   }, []);
-
-  useEffect(() => {
-    setMobileOpen(false);
-    setMobileGroup(null);
-    setDesktopGroup(null);
-    setLanguageOpen(false);
-  }, [path, locale]);
 
   useEffect(() => {
     const onPointerDown = (event: PointerEvent) => {

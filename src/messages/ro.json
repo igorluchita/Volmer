@@ -12,29 +12,28 @@
       ]
     },
     "hero": {
-      "eyebrow": "Centrul auditiv Volmer · Chișinău",
-      "titleLine1": "Implicați-vă în conversație.",
-      "titleLine2": "Fiți mai aproape de cei dragi.",
-      "subheadline": "Primul pas — evaluarea gratuită. Fără obligații.",
+      "eyebrow": "Un cadou de la Volmer · Chișinău",
+      "titleLine1": "Programați-vă online.",
+      "titleLine2": "Primiți un voucher de 1.000 lei.",
+      "subheadline": "Un pas simplu pentru auzul dumneavoastră, cu un beneficiu în plus.",
       "paragraphs": [
-        "Știți ce este cel mai greu când auzul scade? Nu sunetele, ci conversațiile pierdute, oamenii rugați să repete și legătura cu cei din jur care se slăbește.",
-        "Veniți la o evaluare gratuită, testați aparatul timp de două săptămâni și verificați-l în viața reală. Apoi decizia vă aparține."
+        "La confirmarea programării online la centrul auditiv Volmer din Chișinău, fiecare persoană primește gratuit un voucher digital de reducere de 1.000 lei la achiziție. Evaluarea auzului este gratuită."
       ],
       "benefits": [
-        "Evaluare gratuită a auzului și consultație",
-        "Două săptămâni de probă (Flex Trial)",
-        "Garanție 2 ani + suport"
+        "Voucher gratuit după confirmare",
+        "Reducere de 1.000 lei la achiziția aparatelor auditive",
+        "Valabil până la 30 ianuarie 2027"
       ],
-      "primaryCta": "Programați-vă la consultația gratuită",
+      "primaryCta": "Programați-vă",
       "secondaryCta": "079 331 839",
-      "imageAlt": "Bunic ascultând o poveste spusă de nepoata sa",
-      "imageBadge": "Disponibil în Chișinău",
-      "floatingEyebrow": "Unitron • Sonova",
-      "floatingTitle": "Adaptare auditivă individuală",
+      "imageAlt": "Voucher cadou Volmer cu panglică și fundă aurie, pe fundal bleumarin",
+      "floatingEyebrow": "Voucher digital",
+      "floatingTitle": "La achiziția aparatelor auditive",
+      "currency": "lei",
       "trustChecks": [
-        "Testare la Volmer",
-        "Selectare individuală",
-        "Garanție 2 ani + suport"
+        "Programare online simplă",
+        "Evaluare gratuită a auzului",
+        "Voucher utilizabil o singură dată"
       ]
     },
     "problem": {
@@ -381,10 +380,14 @@
         "confirmedTitle": "Programarea a fost confirmată",
         "confirmedText": "Vă așteptăm pe {date} la ora {time}, la adresa: Strada Mitropolit Varlaam 69, Chișinău.",
         "confirmedReminder": "Salvați data și ora în calendar sau faceți o captură de ecran, ca să aveți programarea la îndemână.",
+        "voucherTitle": "Voucherul dumneavoastră pentru aparate auditive — reducere de 1.000 MDL",
+        "voucherCodeLabel": "Codul voucherului",
+        "voucherExpiry": "Valabil până la 30 ianuarie 2027 inclusiv.",
+        "openVoucher": "Deschideți voucherul și codul QR",
         "phonePrompt": "Aveți nevoie de ajutor? Sunați-ne:",
         "bookAnother": "Faceți o altă programare",
         "sending": "Se confirmă…",
-        "privacyNote": "Datele sunt folosite doar pentru organizarea programării.",
+        "privacyNote": "Vom folosi numărul indicat pentru a vă trimite prin SMS confirmarea programării.",
         "sensitiveMessageNote": "Nu includeți informații medicale sensibile în mesaj."
       },
       "mapTitle": "Hartă: adresa Volmer din Chișinău",
@@ -859,7 +862,15 @@
         },
         {
           "title": "Gestionarea programării",
-          "text": "Programarea este gestionată prin Google Calendar. Formularul verifică disponibilitatea și, la confirmare, creează o intrare în calendar. Dacă aveți întrebări despre o programare, ne puteți contacta folosind datele de mai jos."
+          "text": "Formularul verifică disponibilitatea și, la confirmare, creează programarea în Google Calendar. Volmer folosește numărul de telefon furnizat pentru a trimite un SMS cu confirmarea programării, prin telefonul mobil al companiei și operatorul de telefonie. Informațiile necesare confirmării sunt prelucrate de aplicația locală Volmer; formularea poate fi generată de un model de limbaj rulat local. Nu includeți informații medicale sensibile în mesajul opțional."
+        },
+        {
+          "title": "Voucherul promoțional",
+          "text": "În perioada campaniei, după confirmarea unei programări online, site-ul emite un voucher digital cu reducere de 1.000 MDL la achiziția aparatelor auditive, valabil până la 30 ianuarie 2027 inclusiv. Înregistrarea voucherului — codul și identificatorul privat, rezervarea asociată, valoarea, termenul și statutul — este păstrată până la sfârșitul zilei de 30 ianuarie 2027, ora Chișinăului, apoi este ștearsă începând cu 31 ianuarie 2027. Ștergerea voucherului nu șterge fișa clientului sau istoricul programării păstrate separat pentru administrarea relației cu clientul. Linkul privat al voucherului afișează numele titularului și codul QR. Personalul autentificat verifică voucherul și îl poate marca drept folosit; reducerea poate fi utilizată o singură dată."
+        },
+        {
+          "title": "Administrarea clienților și a probelor",
+          "text": "Pentru administrarea relației cu clienții, aplicația poate păstra numele și prenumele, telefonul, emailul furnizat, limba preferată, notițe administrative, datele programărilor și informații despre aparatele auditive date în probă, inclusiv brandul, modelul, seria opțională și perioada de probă. Datele sunt stocate în baza aplicației de pe hosting și sunt accesibile personalului autentificat în funcție de rol și atribuții. Accesul la notițe administrative și la informațiile despre probe este limitat rolurilor autorizate pentru aceste operațiuni. Notițele sunt pentru uz administrativ; nu introduceți diagnostice sau alte informații medicale sensibile. Pentru actualizarea datelor sau întrebări privind păstrarea lor, contactați Volmer folosind datele de mai jos."
         },
         {
           "title": "Preferințe și servicii externe",

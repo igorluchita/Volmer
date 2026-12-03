@@ -1,6 +1,5 @@
 import Image from 'next/image';
 import { ArrowRight, CalendarDays, Check, Headphones, MapPin, Phone, Sparkles } from 'lucide-react';
-import { getTranslations } from 'next-intl/server';
 import { siteConfig } from '@/config/site';
 import { hearingAidFamilies } from '@/content/hearing-aids-catalog';
 import './chisinau-landing.css';
@@ -43,9 +42,22 @@ const copy = {
 
 export async function ChisinauLanding({ locale }: { locale: Locale }) {
   const t = copy[locale];
-  const homeHero = await getTranslations({ locale, namespace: 'HomePage.hero' });
-  const trustChecks = homeHero.raw('trustChecks') as string[];
   const ru = locale === 'ru';
+  const hero = ru ? {
+    eyebrow: 'Центр слуха Volmer · Кишинёв',
+    imageAlt: 'Дедушка слушает историю, которую рассказывает внучка',
+    imageBadge: 'Доступно в Кишинёве',
+    floatingEyebrow: 'Unitron • Sonova',
+    floatingTitle: 'Индивидуальная настройка слуха',
+    trustChecks: ['Тестирование в Volmer', 'Индивидуальный подбор', 'Гарантия 2 года + поддержка'],
+  } : {
+    eyebrow: 'Centrul auditiv Volmer · Chișinău',
+    imageAlt: 'Bunic ascultând o poveste spusă de nepoata sa',
+    imageBadge: 'Disponibil în Chișinău',
+    floatingEyebrow: 'Unitron • Sonova',
+    floatingTitle: 'Adaptare auditivă individuală',
+    trustChecks: ['Testare la Volmer', 'Selectare individuală', 'Garanție 2 ani + suport'],
+  };
   const booking = `/${locale}/#booking-form`;
   const catalog = `/${locale}/aparate-auditive/`;
   const breadcrumb = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -60,12 +72,12 @@ export async function ChisinauLanding({ locale }: { locale: Locale }) {
         <div className="hp-hero-copy">
           <p className="hp-hero-eyebrow">
             <Sparkles size={17} aria-hidden="true" />
-            {homeHero('eyebrow')}
+            {hero.eyebrow}
           </p>
           <h1 id="chisinau-hero-title">{t.title}</h1>
           <p className="hp-hero-subheadline">{t.location}</p>
           <div className="hp-hero-body"><p>{t.intro}</p></div>
-          <ul className="hp-hero-benefits" aria-label={homeHero('eyebrow')}>
+          <ul className="hp-hero-benefits" aria-label={hero.eyebrow}>
             <li><span aria-hidden="true" />{ru ? 'Бесплатная оценка слуха' : 'Evaluare gratuită a auzului'}</li>
             <li><span aria-hidden="true" />{ru ? 'Две недели Flex Trial' : 'Două săptămâni Flex Trial'}</li>
             <li><span aria-hidden="true" />{ru ? 'Индивидуальная настройка и поддержка' : 'Reglare individuală și suport'}</li>
@@ -77,17 +89,17 @@ export async function ChisinauLanding({ locale }: { locale: Locale }) {
         </div>
 
         <div className="hp-hero-media">
-          <Image src="/images/homepage/hero.webp" alt={homeHero('imageAlt')} fill priority sizes="(max-width: 860px) calc(100vw - 48px), (max-width: 1200px) 43vw, 540px" />
-          <span className="hp-hero-image-badge">{homeHero('imageBadge')}</span>
+          <Image src="/images/homepage/hero.webp" alt={hero.imageAlt} fill priority sizes="(max-width: 860px) calc(100vw - 48px), (max-width: 1200px) 43vw, 540px" />
+          <span className="hp-hero-image-badge">{hero.imageBadge}</span>
           <div className="hp-hero-floating-card">
             <span className="hp-hero-floating-icon" aria-hidden="true"><Headphones size={22} /></span>
-            <span><b>{homeHero('floatingEyebrow')}</b><strong>{homeHero('floatingTitle')}</strong></span>
+            <span><b>{hero.floatingEyebrow}</b><strong>{hero.floatingTitle}</strong></span>
           </div>
         </div>
       </div>
 
-      <ul className="hp-hero-trust" aria-label={homeHero('eyebrow')}>
-        {trustChecks.map((item) => <li key={item}><Check size={17} aria-hidden="true" />{item}</li>)}
+      <ul className="hp-hero-trust" aria-label={hero.eyebrow}>
+        {hero.trustChecks.map((item) => <li key={item}><Check size={17} aria-hidden="true" />{item}</li>)}
       </ul>
     </section>
     <section className="ch-section container"><h2>{t.why}</h2><div className="ch-card-grid">{t.benefits.map(([title, body]) => <article className="ch-card" key={title}><span className="ch-index">✓</span><h3>{title}</h3><p>{body}</p></article>)}</div></section>

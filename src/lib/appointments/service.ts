@@ -61,10 +61,18 @@ export async function getAvailabilityForMonth(calendar: AppointmentCalendar, mon
   return getMonthAvailability(month, events, now);
 }
 
+export function getAppointmentEventId(calendarId: string, input: Pick<AppointmentInput, "date" | "time">, now = new Date()): string {
+  const slot = getAvailableSlots(input.date, [], now).find((candidate) => candidate.time === input.time);
+  if (!slot) throw new SlotUnavailableError();
+  return appointmentEventId(calendarId, slot);
+}
+
 export async function bookAppointment(
   calendar: AppointmentCalendar,
   input: AppointmentInput,
   now = new Date(),
+  requestId?: string,
+  voucherPublicId?: string,
 ): Promise<AppointmentSlot> {
   const range = getLocalDayRange(input.date);
   const slot = getAvailableSlots(input.date, [], now).find((candidate) => candidate.time === input.time);
@@ -73,19 +81,24 @@ export async function bookAppointment(
 
   return withSlotLock(lockKey, async () => {
     const events = await calendar.listEvents(range.start, range.end);
+    const id = appointmentEventId(calendar.calendarId, slot);
+    const existingEvent = events.find((event) => event.id === id);
+    if (existingEvent && requestId && existingEvent.description?.includes(`Cod rezervare website: ${requestId}`)) {
+      return slot;
+    }
     const stillAvailable = getAvailableSlots(input.date, events, now).find((candidate) => candidate.time === input.time);
     if (!stillAvailable) throw new SlotUnavailableError();
 
     const clientName = input.name;
-    const id = encodeBase32Hex(createHash("sha256")
-      .update(`${calendar.calendarId}|${stillAvailable.start.toISOString()}|${stillAvailable.end.toISOString()}`)
-      .digest());
     const description = [
       "Programare online Volmer",
       "",
       `Client: ${clientName}`,
       `Telefon: ${input.phone}`,
+      `Limba: ${input.locale}`,
       `Programarea este pentru: ${input.appointmentFor === "parent" ? "un părinte" : "mine"}`,
+      ...(requestId ? [`Cod rezervare website: ${requestId}`] : []),
+      ...(voucherPublicId ? [`Voucher: ${new URL(`/cupoane/${encodeURIComponent(voucherPublicId)}/?lang=${input.locale}`, siteConfig.siteUrl).toString()}`] : []),
       ...(input.message ? [`Mesaj: ${input.message}`] : []),
       "",
       "Sursa: volmer.md",
@@ -101,6 +114,12 @@ export async function bookAppointment(
     });
     return stillAvailable;
   });
+}
+
+function appointmentEventId(calendarId: string, slot: AppointmentSlot): string {
+  return encodeBase32Hex(createHash("sha256")
+    .update(`${calendarId}|${slot.start.toISOString()}|${slot.end.toISOString()}`)
+    .digest());
 }
 
 function encodeBase32Hex(bytes: Uint8Array): string {
