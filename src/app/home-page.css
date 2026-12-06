@@ -2238,6 +2238,256 @@
   .hp-hero-voucher-purpose { font-size: 8px; }
 }
 
+/* Photo-first home hero with only the two primary actions. */
+.hp-hero-home {
+  isolation: isolate;
+  min-height: 0;
+  aspect-ratio: 2;
+  background: #10233b;
+}
+.hp-hero-home::before {
+  display: none;
+  position: absolute;
+  z-index: 1;
+  inset: 45% 0 0;
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(180deg, transparent, rgb(5 18 34 / 48%));
+  content: "";
+  pointer-events: none;
+}
+.hp-hero-home-visual {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  border-radius: inherit;
+  container-type: size;
+}
+.hp-hero-home-image {
+  z-index: 0;
+  object-fit: cover;
+  object-position: center;
+}
+.hp-hero-home-copy {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  color: #fff7e9;
+  pointer-events: none;
+}
+.hp-hero-home-message {
+  position: absolute;
+  top: 10%;
+  left: 8%;
+  width: 47%;
+  isolation: isolate;
+  text-align: center;
+}
+.hp-hero-home-message::before {
+  position: absolute;
+  z-index: -1;
+  inset: -8% -6%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, rgb(75 43 31 / 15%), transparent 72%);
+  content: "";
+  filter: blur(16px);
+  pointer-events: none;
+}
+.hp-hero-home-message h1 {
+  margin: 0;
+  color: #f2cb79;
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+  font-size: clamp(37px, 4.4vw, 64px);
+  font-style: italic;
+  font-weight: 700;
+  line-height: .96;
+  letter-spacing: -.035em;
+  text-shadow: 0 2px 16px rgb(53 30 20 / 24%);
+  text-wrap: balance;
+}
+.hp-hero-home-message h1 span { display: block; }
+.hp-hero-home-message p {
+  max-width: 96%;
+  margin: 10px auto 0;
+  color: #fff8ef;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(19px, 2vw, 29px);
+  font-style: italic;
+  line-height: 1.08;
+  text-shadow: 0 2px 9px rgb(43 25 18 / 60%);
+  text-wrap: balance;
+}
+.hp-hero-home-rule {
+  display: block;
+  width: clamp(72px, 10vw, 138px);
+  height: 5px;
+  margin: 15px auto 0;
+  border-radius: 99px;
+  background: linear-gradient(90deg, #d89b26, #ffe39b, #d89b26);
+  box-shadow: 0 1px 8px rgb(242 203 121 / 28%);
+}
+.hp-hero-home-voucher {
+  position: absolute;
+  top: 71%;
+  left: 34%;
+  display: flex;
+  width: 28%;
+  flex-direction: column;
+  align-items: center;
+  color: #59401f;
+  font-family: Georgia, "Times New Roman", serif;
+  /* Follow the card edges and let the paper texture show through the ink. */
+  transform: translate(-50%, -50%) rotate(-4deg) skewX(7deg);
+  mix-blend-mode: multiply;
+  text-align: center;
+}
+.hp-hero-home-voucher-label {
+  margin: 0;
+  color: #785a1b;
+  font-size: 1.3cqw;
+  font-weight: 750;
+  letter-spacing: .2em;
+}
+.hp-hero-home-voucher-amount {
+  margin: 2px 0 0;
+  color: #795400;
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+  font-size: 5.8cqw;
+  font-weight: 700;
+  letter-spacing: -.045em;
+  line-height: .98;
+  white-space: nowrap;
+}
+.hp-hero-home-voucher-purpose {
+  margin: 3px 0 0;
+  font-size: 1.45cqw;
+  font-style: italic;
+  font-weight: 650;
+  line-height: 1.08;
+}
+.hp-hero-home-voucher-validity {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin: .7cqw 0 0;
+  padding: .45cqw 0 0;
+  border-top: 1px solid rgb(117 80 27 / 42%);
+  font-size: 1.15cqw;
+  font-style: italic;
+  font-weight: 650;
+  line-height: 1.12;
+}
+.hp-hero-home-voucher-validity svg { flex: none; color: #9a6a0b; }
+.hp-hero-home-actions {
+  position: absolute;
+  z-index: 2;
+  right: clamp(20px, 3.4vw, 42px);
+  bottom: clamp(20px, 3vw, 34px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border: 1px solid rgb(255 255 255 / 32%);
+  border-radius: 18px;
+  background: rgb(8 28 50 / 76%);
+  box-shadow: 0 16px 36px rgb(0 0 0 / 24%);
+  backdrop-filter: blur(12px);
+}
+.hp-hero-home-actions .hp-button {
+  min-height: 48px;
+  padding: 12px 18px;
+  white-space: nowrap;
+}
+.hp-hero-home-actions .hp-button-primary {
+  background: #cf4800;
+  color: #fff;
+}
+.hp-hero-home-actions .hp-button-secondary {
+  border-color: rgb(255 255 255 / 30%);
+  background: rgb(255 255 255 / 12%);
+  color: #fff;
+}
+@media (max-width: 760px) {
+  .hp-hero-home {
+    min-height: 0;
+    aspect-ratio: auto;
+  }
+  .hp-hero-home::before { display: none; }
+  .hp-hero-home-visual {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    flex: none;
+    border-radius: 22px 22px 0 0;
+  }
+  .hp-hero-home-image { object-position: center 12px; }
+  .hp-hero-home-message {
+    top: 10%;
+    left: 4%;
+    width: 54%;
+  }
+  .hp-hero-home .hp-hero-home-message h1 { font-size: clamp(19px, 5.4vw, 37px); line-height: .96; }
+  .hp-hero-home-message p { margin-top: 5px; font-size: clamp(10px, 2.6vw, 18px); line-height: 1.04; }
+  .hp-hero-home-rule { width: 46px; height: 3px; margin-top: 7px; }
+  .hp-hero-home-voucher { top: 76%; left: 33%; width: 30%; }
+  .hp-hero-home-voucher-label { font-size: clamp(7px, 1.9vw, 13px); }
+  .hp-hero-home-voucher-amount { margin-top: 1px; font-size: 6.4cqw; }
+  .hp-hero-home-voucher-purpose { margin-top: 1px; font-size: clamp(7px, 1.8vw, 13px); }
+  .hp-hero-home-voucher-validity { gap: 3px; margin-top: 4px; padding: 2px 0 0; font-size: max(7px, 1.55cqw); }
+  .hp-hero-home-voucher-validity svg { width: 10px; height: 10px; }
+  .hp-hero-home-actions {
+    position: relative;
+    inset: auto;
+    isolation: isolate;
+    overflow: hidden;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid rgb(255 255 255 / 24%);
+    border-top: 1px solid rgb(255 255 255 / 36%);
+    border-radius: 0 0 22px 22px;
+    background: rgb(13 35 59 / 24%);
+    box-shadow: inset 0 1px rgb(255 255 255 / 10%);
+    backdrop-filter: blur(16px) saturate(1.3);
+    -webkit-backdrop-filter: blur(16px) saturate(1.3);
+  }
+  .hp-hero-home-actions::before,
+  .hp-hero-home-actions::after {
+    position: absolute;
+    z-index: -1;
+    inset: -18px;
+    content: "";
+    pointer-events: none;
+  }
+  .hp-hero-home-actions::before {
+    background: url("/images/homepage/holiday-voucher-hero-v4.webp") center 82% / cover no-repeat;
+    filter: blur(14px);
+    transform: scale(1.08);
+  }
+  .hp-hero-home-actions::after {
+    background: linear-gradient(100deg, rgb(8 27 47 / 54%), rgb(17 43 68 / 38%));
+  }
+  .hp-hero-home-actions .hp-button {
+    position: relative;
+    z-index: 1;
+  }
+  .hp-hero-home-actions .hp-button {
+    min-height: 42px;
+    padding: 9px 11px;
+    gap: 7px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 430px) {
+  .hp-hero-home-actions { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .hp-hero-home-actions .hp-button { width: 100%; }
+}
+
 .hp-section { margin-top: 68px; }
 .hp-surface { padding: clamp(30px, 3.3vw, 44px); border-radius: 26px; }
 .hp-section-heading h2,

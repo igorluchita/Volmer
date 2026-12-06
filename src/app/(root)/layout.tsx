@@ -5,6 +5,7 @@ import "../home-page.css";
 import "../hearing-aids-page.css";
 import "../blog-test-pages.css";
 import "../editorial-pages.css";
+import "../contact-booking.css";
 import "../vouchers.css";
 import "../volmeradmin.css";
 import { siteConfig } from "@/config/site";
